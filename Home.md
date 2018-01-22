@@ -1,1 +1,0 @@
-The documentation of Lingua-Align is currently available at https://bitbucket.org/tiedemann/lingua-align/wiki/Home
